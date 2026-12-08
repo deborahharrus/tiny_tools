@@ -1,8 +1,25 @@
 # DH Tiny Tools
 
-A collection of small, focused Python utilities designed to solve specific tasks efficiently. These tools are built with simplicity and reusability in mind.
+A collection of small, focused utilities designed to solve specific tasks efficiently. These tools are built with simplicity and reusability in mind.
 
 ## Tools Included
+
+### 🔖 [Extract IDs](extract-ids-extension/)
+A local Chrome extension that extracts depIDs, EMD IDs, or PDB IDs from selected page text and copies them to the clipboard as a comma-separated list.
+
+**Features:**
+- Right-click context menu on selected text
+- depIDs (`D_` + 10 digits)
+- EMD IDs (`EMD-` + 4–6 digits)
+- PDB IDs (extended `pdb_XXXXXXXX` and legacy 4-character)
+- Deduplicated clipboard output
+- Notification when nothing matches
+
+**Quick Start:**
+1. Open `chrome://extensions`
+2. Enable **Developer mode**
+3. Click **Load unpacked**
+4. Select the `extract-ids-extension` folder
 
 ### 📡 [Check Online](check_online/)
 A URL accessibility checker that processes multiple URLs from a text file and reports their status. Perfect for verifying if bookmarks, links, or resources are still available.
@@ -119,7 +136,14 @@ Each tool is self-contained and can be used independently. Navigate to the speci
 ### Tool Directory Structure
 
 ```
-dh_tiny_tools/
+tiny_tools/
+├── extract-ids-extension/
+│   ├── manifest.json
+│   ├── background.js
+│   ├── offscreen.html
+│   ├── offscreen.js
+│   ├── icons/
+│   └── README.md
 ├── check_online/
 │   ├── check_online.py
 │   └── README.md
