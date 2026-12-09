@@ -5,7 +5,7 @@ A collection of small, focused utilities designed to solve specific tasks effici
 ## Tools Included
 
 ### 🔖 [Extract IDs](extract-ids-extension/)
-A local Chrome extension that extracts depIDs, EMD IDs, or PDB IDs from selected page text and copies them to the clipboard as a comma-separated list.
+A local Chrome and Firefox extension that extracts depIDs, EMD IDs, or PDB IDs from selected page text and copies them to the clipboard as a comma-separated list.
 
 **Features:**
 - Right-click context menu on selected text
@@ -14,12 +14,18 @@ A local Chrome extension that extracts depIDs, EMD IDs, or PDB IDs from selected
 - PDB IDs (extended `pdb_XXXXXXXX` and legacy 4-character)
 - Deduplicated clipboard output
 - Notification when nothing matches
+- Chrome and Firefox packages
 
-**Quick Start:**
+**Quick Start (Chrome):**
 1. Open `chrome://extensions`
 2. Enable **Developer mode**
 3. Click **Load unpacked**
 4. Select the `extract-ids-extension` folder
+
+**Quick Start (Firefox):**
+1. Open `about:debugging` → **This Firefox**
+2. Click **Load Temporary Add-on**
+3. Select `extract-ids-extension/firefox/manifest.json`
 
 ### 📡 [Check Online](check_online/)
 A URL accessibility checker that processes multiple URLs from a text file and reports their status. Perfect for verifying if bookmarks, links, or resources are still available.
@@ -143,6 +149,7 @@ tiny_tools/
 │   ├── offscreen.html
 │   ├── offscreen.js
 │   ├── icons/
+│   ├── firefox/
 │   └── README.md
 ├── check_online/
 │   ├── check_online.py
